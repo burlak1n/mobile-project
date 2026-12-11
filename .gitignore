@@ -5,6 +5,10 @@ build/
 gradle-app.setting
 .gradletasknamecache
 
+# Local toolchain / Gradle home (installed for this machine, not part of the project)
+.toolchain/
+.gradle-home/
+
 # Android
 local.properties
 *.apk
