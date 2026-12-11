@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Порог</string>
+
+    <!-- Согласие -->
+    <string name="consent_title">Порог</string>
+    <string name="consent_lead">Учебный пилот измерения порога обнаружения конструкта</string>
+    <string name="consent_body">Это учебный исследовательский пилот. Вы увидите пары коротких дневниковых текстов и выберете, в каком из них сильнее выражена заданная характеристика. Все тексты синтетические, персональные данные не собираются. Ответы хранятся только на этом устройстве и могут быть удалены в любой момент.</string>
+    <string name="consent_checkbox">Я согласен(на) на участие</string>
+    <string name="consent_start">Начать</string>
+    <string name="consent_method_link">Методика</string>
+    <string name="consent_revoke">Отозвать согласие и удалить данные</string>
+    <string name="consent_revoked">Согласие отозвано, локальные данные удалены</string>
+
+    <!-- Настройка -->
+    <string name="setup_title">Настройка сессии</string>
+    <string name="setup_axis_question">Какую характеристику измеряем?</string>
+    <string name="axis_l">Локус</string>
+    <string name="axis_s">Стабильность</string>
+    <string name="axis_g">Глобальность</string>
+    <string name="axis_l_desc">Кому принадлежит причина события: человеку или обстоятельствам</string>
+    <string name="axis_s_desc">Насколько причина постоянна, а не временна</string>
+    <string name="axis_g_desc">Насколько причина широка, а не относится к одному случаю</string>
+    <string name="setup_code_label">Код участника (необязательно)</string>
+    <string name="setup_code_hint">Например, P-001</string>
+    <string name="setup_code_error">До 32 символов, без пробелов, почты и имени</string>
+    <string name="setup_start">Начать сессию</string>
+    <string name="setup_active_found">Есть незавершённая сессия</string>
+    <string name="setup_continue">Продолжить</string>
+    <string name="setup_restart">Начать заново</string>
+    <string name="setup_history">История</string>
+    <string name="setup_method">Методика</string>
+
+    <!-- Проба -->
+    <string name="trial_progress">Пара %1$d из %2$d</string>
+    <string name="trial_axis">Ось: %1$s</string>
+    <string name="trial_question">В каком тексте сильнее выражено: %1$s?</string>
+    <string name="trial_text_a">Текст A</string>
+    <string name="trial_text_b">Текст B</string>
+    <string name="trial_choose_a">Выбрать текст A</string>
+    <string name="trial_choose_b">Выбрать текст B</string>
+    <string name="trial_selected_a">Выбран текст A</string>
+    <string name="trial_selected_b">Выбран текст B</string>
+    <string name="trial_confidence_question">Насколько вы уверены в ответе?</string>
+    <string name="confidence_low">Низкая</string>
+    <string name="confidence_medium">Средняя</string>
+    <string name="confidence_high">Высокая</string>
+    <string name="trial_next">Дальше</string>
+    <string name="trial_no_back">Вернуться к предыдущей паре нельзя: это нарушило бы измерение.</string>
+    <string name="trial_abort">Прервать сессию</string>
+    <string name="trial_abort_confirm">Прервать сессию? Незавершённый прогресс сохранится, его можно будет продолжить.</string>
+    <string name="trial_abort_yes">Прервать</string>
+    <string name="trial_abort_no">Продолжить измерение</string>
+
+    <!-- Результат -->
+    <string name="result_title">Результат</string>
+    <string name="result_estimated">Порог обнаружения: %1$s дозы</string>
+    <string name="result_ci">Доверительный интервал 95%%: %1$s–%2$s</string>
+    <string name="result_not_estimated">Порог не оценён</string>
+    <string name="result_reason">Причина: %1$s</string>
+    <string name="result_trials">Проб: %1$d</string>
+    <string name="result_reversals">Разворотов: %1$d</string>
+    <string name="result_attention">Доля очень быстрых ответов: %1$d%%</string>
+    <string name="result_saved">Сессия сохранена в историю</string>
+    <string name="result_to_history">В историю</string>
+    <string name="result_new_session">Ещё сессия</string>
+    <string name="reason_too_few_trials">слишком мало проб (нужно не меньше %1$d)</string>
+    <string name="reason_too_few_reversals">слишком мало разворотов лестницы</string>
+    <string name="reason_no_variation">все ответы одинаковы, нет вариации</string>
+    <string name="reason_inattentive">слишком много очень быстрых ответов</string>
+    <string name="reason_out_of_range">порог вне проверяемого диапазона доз</string>
+    <string name="reason_bank_exhausted">банк пар для этой оси исчерпан</string>
+    <string name="reason_aborted">сессия прервана</string>
+
+    <!-- История -->
+    <string name="history_title">История</string>
+    <string name="history_empty">Завершённых сессий пока нет</string>
+    <string name="history_item">%1$s · %2$s · %3$s</string>
+    <string name="history_estimated">порог %1$s (%2$s–%3$s)</string>
+    <string name="history_not_estimated">не оценён</string>
+    <string name="history_export">Экспорт JSON</string>
+    <string name="history_share">Поделиться</string>
+    <string name="history_copy">Скопировать</string>
+    <string name="history_copied">JSON скопирован в буфер обмена</string>
+    <string name="history_clear">Очистить историю и данные</string>
+    <string name="history_clear_confirm">Удалить все сессии, текущий прогресс и отозвать согласие? Действие необратимо.</string>
+    <string name="history_clear_yes">Удалить всё</string>
+    <string name="history_clear_no">Отмена</string>
+    <string name="history_cleared">История и текущая сессия удалены</string>
+    <string name="history_back">Назад</string>
+    <string name="share_chooser">Экспорт сессий</string>
+
+    <!-- Методика -->
+    <string name="method_title">Методика</string>
+    <string name="method_p1">В каждой пробе показываются два текста одного и того же эпизода: исходный и отредактированный. Участник выбирает, в каком тексте сильнее выражена заданная характеристика. Это процедура двухальтернативного вынужденного выбора (2AFC): правильный ответ — выбор отредактированного текста, но сторона показа меняется случайно, чтобы исключить позиционную стратегию.</string>
+    <string name="method_p2">Доза правки — от 1 до 5, где 5 означает наиболее сильное изменение целевого конструкта. Лестница начинает с дозы 3. После двух правильных ответов подряд доза уменьшается на 1, после ошибки увеличивается на 1. Такая схема «2 вниз, 1 вверх» адаптивно приближает сложность к точке, где участник ещё различает правку.</string>
+    <string name="method_p3" formatted="false">Порог определяется как доза, при которой вероятность правильного ответа равна 70,7%. Для этого подгоняется психометрическая функция с учётом угадывания 50% и редких ошибок внимания. Доверительный интервал строится бутстрэпом по пробам с сохранённым сидом.</string>
+    <string name="method_p4">«Порог не оценён» — честный результат, а не ошибка приложения. Он появляется, если проб или разворотов слишком мало, все ответы одинаковы, слишком много ответов быстрее 300 мс, оценка выходит за проверяемый диапазон доз, банк пар исчерпан или сессия прервана.</string>
+    <string name="method_p5">Ограничения: предполагается монотонность психометрической функции и отсутствие сильного обучения или усталости; дозы дискретны; 2AFC не заменяет основное человеческое плечо исследования. В приложении нет сети и реальных персональных данных; всё хранится локально.</string>
+    <string name="method_back">Назад</string>
+
+    <!-- Общее -->
+    <string name="back">Назад</string>
+    <string name="error_no_bank">Не удалось загрузить банк пар. Проверьте установку приложения.</string>
+</resources>
