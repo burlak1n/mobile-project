@@ -23,6 +23,7 @@ Android-приложение «Порог» — учебный психофиз�
 | Package | `ru.ingroupsts.porog` |
 | Проверено на устройстве/эмуляторе | да: `Small_Phone_API_35` (Android 15, API 35) |
 | Сборка и тесты | **BUILD SUCCESSFUL**, 58 тестов, 0 ошибок (2026-12-12) |
+| CI | GitHub Actions, run `48880185883`, **success** |
 
 Gradle wrapper (`gradlew`, `gradlew.bat`, `gradle/wrapper/gradle-wrapper.jar`) включён в репозиторий; `gradle-wrapper.properties` указывает на Gradle 8.11.1. Wrapper скопирован из существующего локального шаблона, а не сгенерирован в этом проекте.
 
@@ -91,4 +92,4 @@ cd porog
 
 ## Версия сдачи
 
-Ветка: `main`. Версия сдачи: тег `v0.1.0`; удалённый репозиторий — `https://github.com/burlak1n/mobile-project`. Хеш версии: `git rev-list -n 1 v0.1.0`.
+Ветка: `main`. Версия сдачи: тег `v0.1.1`; удалённый репозиторий — `https://github.com/burlak1n/mobile-project`. Хеш версии: `git rev-list -n 1 v0.1.1`.
