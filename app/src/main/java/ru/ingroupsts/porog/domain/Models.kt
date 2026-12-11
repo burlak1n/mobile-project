@@ -69,7 +69,7 @@ data class SessionConfig(
 /** Проверка кода участника: короткий технический код, без пробелов, почты и имён. */
 object ParticipantCode {
     const val MAX_LENGTH = 32
-    private val ALLOWED = Regex("^[A-Za-z0-9_-]{1,$MAX_LENGTH}$")
+    private val ALLOWED = Regex("^[A-Za-z0-9_-]{1,$MAX_LENGTH}\$")
 
     fun isValid(code: String): Boolean = ALLOWED.matches(code)
 }
